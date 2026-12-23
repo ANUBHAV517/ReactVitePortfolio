@@ -14,7 +14,7 @@ function Contact({ sidebarOpen, isMobile }) {
         'service_mygks2o',
         'template_num5q2k',
         form.current,
-        'Kyz2aO-krng4Ydn6q'
+        'HOrgSiiR3LGh-qt91'
       )
       .then(
         (result) => {
