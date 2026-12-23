@@ -11,7 +11,7 @@ function Contact({ sidebarOpen, isMobile }) {
 
     emailjs
       .sendForm(
-        'service_nmjfc6m',
+        'service_mygks2o',
         'template_num5q2k',
         form.current,
         'Kyz2aO-krng4Ydn6q'
